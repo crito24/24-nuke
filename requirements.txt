@@ -4,7 +4,6 @@ aiosignal==1.4.0
 altgraph==0.17.5
 attrs==26.1.0
 audioop-lts==0.2.2
-discord.py==2.7.1
 frozenlist==1.8.0
 idna==3.21
 multidict==7.2.1
@@ -17,4 +16,6 @@ pyinstaller-hooks-contrib==2026.10
 pywin32-ctypes==0.2.3
 setuptools==84.2.1
 yarl==1.25.1
+discord.py[voice]
 PyNaCl
+davey

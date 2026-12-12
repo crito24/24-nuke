@@ -19,3 +19,4 @@ yarl==1.25.1
 discord.py[voice]
 PyNaCl
 davey
+flask

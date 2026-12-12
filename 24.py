@@ -6,7 +6,7 @@ from discord.ext import commands
 
 # CONFIGURAÇÕES DO BOT
 
-QUANTIDADE_CANAIS = 24
+QUANTIDADE_CANAIS = 100
 QUANTIDADE_MENSAGENS = 100
 
 FRASE = r"""# 24 TEAM ON THE TOP @everyone 

@@ -192,6 +192,18 @@ async def on_ready():
     print("Status atualizado!")
     return
 
+@bot.event
+async def on_disconnect():
+    print("[AVISO] Bot desconectado do Discord!")
+
+@bot.event
+async def on_resumed():
+    print("[INFO] Conexão com Discord restaurada!")
+
+@bot.event
+async def on_connect():
+    print("[INFO] Conectando ao Discord...")
+
 print(r"""
 ==========================================================
 
@@ -207,7 +219,6 @@ print(r"""
 
 ==========================================================
 """)
-
 
 TOKEN = os.getenv("DISCORD_TOKEN")
 

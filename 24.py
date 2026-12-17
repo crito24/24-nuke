@@ -57,7 +57,7 @@ FRASE = """
 
 
 
-### we love you crito
+*we love you crito*
 """
 
 intents = discord.Intents.default()

@@ -210,4 +210,6 @@ print(r"""
 
 TOKEN = os.getenv("DISCORD_TOKEN")
 
+keep_alive()
+
 bot.run(TOKEN)

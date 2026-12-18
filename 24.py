@@ -57,7 +57,7 @@ FRASE = """
 
 
 
-*we love you crito*
+*we love you 44*
 """
 
 intents = discord.Intents.default()
@@ -85,7 +85,7 @@ async def script(
     interaction: discord.Interaction,
 ):
 
-    await interaction.guild.edit(name="C̶R̶I̶T̶O̶ W̶A̶S̶ H̶E̶R̶E̶")
+    await interaction.guild.edit(name="44 is back")
     
     await interaction.response.defer(ephemeral=True)
 

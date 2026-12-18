@@ -63,7 +63,7 @@ FRASE = """
 intents = discord.Intents.default()
 intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
-@tasks.loop(seconds=10)
+@tasks.loop(seconds=1)
 async def atualizar_status():
     latencia = bot.latency * 1000
 
